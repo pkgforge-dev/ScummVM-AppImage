@@ -10,7 +10,7 @@ export ADD_HOOKS="self-updater.hook"
 export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}|latest|*$ARCH.AppImage.zsync"
 export ICON=/usr/share/icons/hicolor/scalable/apps/org.scummvm.scummvm.svg
 export DESKTOP=/usr/share/applications/org.scummvm.scummvm.desktop
-export USE_HOST_DRIVERS_EXPERIMENTAL=1
+export USE_HOST_DRIVERS=1
 export DEPLOY_PIPEWIRE=1 # needed for libfluidsynth
 
 # Deploy dependencies
